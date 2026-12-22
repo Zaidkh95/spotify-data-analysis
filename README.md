@@ -64,7 +64,9 @@ Pop has the highest total, but it also has the most songs. Latin has the best me
 - *Into the Horizon* is the most popular song (95), and *Dreaming in the Mountain* is the most listened (1,842M streams).
 - Only 4 songs are in both top 10 lists, so popular and most listened are not the same thing.
 - Sofia Vega has 14.3% of all streams with only 6 songs. The top 10 artists together have 56.5%.
+- By average popularity (artists with 3 songs or more), Sofia Vega is first (70.5) and Isaiah Thompson is second (69.8). 7 artists are in the top 10 for both streams and popularity.
 - Emerald Coast has the most songs (10) but is number 11 in streams. More songs help (Spearman 0.55), but they are not enough.
+- More songs don't make an artist more popular: the correlation with average popularity is -0.04.
 
 ## 6. Does the sound matter?
 
